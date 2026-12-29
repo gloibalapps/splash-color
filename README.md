@@ -25,7 +25,7 @@ npx expo start
 
 ## Android APK
 
-The EAS `preview` profile builds an installable APK:
+The Expo project is [splash-color](https://expo.dev/accounts/globalappss-team/projects/splash-color) on the `globalappss-team` account. The EAS `preview` profile builds an installable APK:
 
 ```sh
 npx eas-cli@latest build --platform android --profile preview
